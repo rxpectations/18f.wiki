@@ -1,2 +1,1 @@
-<iframe src="google.com" width=500 height=500/>
-<a href=#>test link</a>
+<iframe width="420" height="315" src="http://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
