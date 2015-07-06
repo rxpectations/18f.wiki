@@ -8,7 +8,8 @@
 
 > [Rxpectations Responsive Showcase Mockup]
 
-> [Rxpectations Style Guide]
+> [Rxpectations Style Guide]  
+  
 
 
 Visual representations of the evolution of our design based on user testing and feedback
