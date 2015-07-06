@@ -10,7 +10,7 @@
 
 > [Rxpectations Style Guide]
 
-###* Visually represents the evolution of our design based on user testing and feedback
+####* Visual representations of the evolution of our design based on user testing and feedback
 * > [Rxpectations Home Page Design Evolution
 
 * > [Rxpectations Drug Detail Page Design Evolution]
