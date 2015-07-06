@@ -1,1 +1,1 @@
-This wiki contains supplementary information further describing the approach and process used to design and develop the Rxpectations application. Select the 'Artifacts' link to the right (-->) to explore.
+This wiki contains supplementary information further describing the approach and process used to design and develop the Rxpectations application. Select the 'Artifacts' link to the right (→) to explore.
