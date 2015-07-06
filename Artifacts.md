@@ -14,7 +14,7 @@
 
 * [Rxpectations Style Guide]  
 
-__Credits__  
+*Credits*  
 * Images for project:  
 https://imagebank.nih.gov/about.cfm  
 https://imagebank.nih.gov/details.cfm?imageid=1412 
