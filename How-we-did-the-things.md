@@ -1,1 +1,0 @@
-Agile process, roadmap and user experience design 
