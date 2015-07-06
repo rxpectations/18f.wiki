@@ -1,0 +1,17 @@
+> [Rxpectations Video](https://vimeo.com/cafeteriafilms/rxpectations)
+
+> [Rxpectations Approach and Process](https://github.cfpb.gov/CFPB/Design-Development-Team/wiki/April-2015-Monthly-Presentation)
+
+> [Rxpectations Final Designs]
+
+* Visually represents the evolution of our design based on user testing and feedback
+###* > [Rxpectations Home Page Design Evolution
+
+###* > [Rxpectations Drug Detail Page Design Evolution]
+
+> [Rxpectations Design Annotations]
+
+> [Rxpectations Responsive Showcase Mockup]
+
+> [Rxpectations Style Guide]
+
