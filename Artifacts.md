@@ -16,7 +16,7 @@
 
 ---
 **Visual representations of the evolution of our design based on user testing and feedback**
-* [Rxpectations Home Page Design Evolution
+* [Rxpectations Home Page Design Evolution]
 
 * [Rxpectations Drug Detail Page Design Evolution]
 
