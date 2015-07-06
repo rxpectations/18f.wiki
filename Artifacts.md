@@ -23,7 +23,7 @@
 ---
 *Credits*  
 * Images used:  
-* https://imagebank.nih.gov/about.cfm  
-* https://imagebank.nih.gov/details.cfm?imageid=1415
+https://imagebank.nih.gov/about.cfm  
+https://imagebank.nih.gov/details.cfm?imageid=1415
 * Icon set: https://useiconic.com/open/
 * Font family: https://www.google.com/fonts/specimen/Roboto
