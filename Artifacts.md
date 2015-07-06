@@ -1,3 +1,5 @@
+**Artifacts produced through our journey of creating Rxpectations**
+
 > [Rxpectations Video](https://vimeo.com/cafeteriafilms/rxpectations)
 
 > [Rxpectations Approach and Process](https://github.cfpb.gov/CFPB/Design-Development-Team/wiki/April-2015-Monthly-Presentation)
