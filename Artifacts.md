@@ -22,6 +22,6 @@
 
 ---
 *Credits*  
-* Images used: https://imagebank.nih.gov/
-* Icon set: https://useiconic.com/open/
-* Font family: https://www.google.com/fonts/specimen/Roboto
+* Images: https://imagebank.nih.gov/
+* Icons: https://useiconic.com/open/
+* Fonts: https://www.google.com/fonts/specimen/Roboto
