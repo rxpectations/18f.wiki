@@ -1,6 +1,6 @@
 **Artifacts produced through our journey of creating Rxpectations**
 
-> [Rxpectations Video](https://vimeo.com/cafeteriafilms/rxpectations)
+> [Rxpectations Video](https://vimeo.com/cafeteriafilms/rxpectations) is a demonstration of highlights from our journey 
 
 > [Rxpectations Approach and Process](https://github.cfpb.gov/CFPB/Design-Development-Team/wiki/April-2015-Monthly-Presentation)
 
@@ -14,7 +14,7 @@
   
 
 
-Visual representations of the evolution of our design based on user testing and feedback
+**Visual representations of the evolution of our design based on user testing and feedback**
 * > [Rxpectations Home Page Design Evolution
 
 * > [Rxpectations Drug Detail Page Design Evolution]
