@@ -12,7 +12,7 @@
 
 * [Responsive Showcase Mockup](https://github.com/rxpectations/18f/blob/dev/_artifacts/responsive-showcase-mockup.jpg)
 
-* [Style Guide](https://github.com/rxpectations/18f/blob/dev/_artifacts/StyleguideV2.pdf)  
+* [Style Guide](https://github.com/rxpectations/18f/blob/dev/_artifacts/StyleguideV2.pdf) is a set of standards describing the colors, typography and other UI elements to consider when developing Rxpectations
 
 * [Home Page Design Evolution](https://github.com/rxpectations/18f/blob/dev/_artifacts/homepage-animated.gif) is an animated GIF showing how the Rxpectations design evolved based on user testing and feedback
 
