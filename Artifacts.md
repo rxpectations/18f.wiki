@@ -1,6 +1,6 @@
 **Delivery approach artifacts**
 
-* [Video](https://github.com/rxpectations/18f/blob/dev/_artifacts/Rxpectations%20Build%20Video.mp4) highlights our journey designing and developing Rxpectations
+* [Build Video](https://github.com/rxpectations/18f/blob/dev/_artifacts/Rxpectations%20Build%20Video.mp4) highlights our journey designing and developing Rxpectations
 
 * [Approach Deck](https://github.com/rxpectations/18f/blob/dev/_artifacts/2015-07-07_Rxpectations_Process%20Deck_vf.pdf) details our approach designing and developing Rxpectations
 
