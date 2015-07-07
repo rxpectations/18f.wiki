@@ -1,6 +1,6 @@
 **Artifacts further describing our design and development approach**
 
-* [Rxpectations Video](https://github.com/rxpectations/18f/blob/dev/public/css/base/_base.styl) highlights our journey designing and developing the application
+* [Rxpectations Video](https://github.com/rxpectations/18f/blob/dev/_artifacts/Rxpectations%20Build%20Video.mp4) highlights our journey designing and developing the application
 
 * [Rxpectations Approach](https://github.cfpb.gov/CFPB/Design-Development-Team/wiki/April-2015-Monthly-Presentation) details our approach designing and developing the application
 
