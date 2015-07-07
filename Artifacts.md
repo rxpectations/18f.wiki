@@ -1,4 +1,4 @@
-**Artifacts produced through our journey of creating Rxpectations**
+**Supplementary information further describing the approach and process used to design and develop the Rxpectations application**
 
 * [Rxpectations Video](https://github.com/rxpectations/18f/blob/dev/public/css/base/_base.styl) highlights our journey designing and developing the application
 
