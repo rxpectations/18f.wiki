@@ -16,10 +16,9 @@
 
 ---
 **Visual representations of the design evolution based on user testing and feedback**
-* [Rxpectations Home Page Design Evolution]
+* [Rxpectations Home Page Design Evolution](https://github.com/rxpectations/18f/blob/dev/_artifacts/homepage-animated.gif)
 
-* [Rxpectations Drug Detail Page Design Evolution]
-
+* [Rxpectations Drug Detail Page Design Evolution](https://github.com/rxpectations/18f/blob/dev/_artifacts/Drug%20Detail%20Page%20Design%20evolution.gif)
 ---
 *Credits*  
 * Images: https://imagebank.nih.gov/
