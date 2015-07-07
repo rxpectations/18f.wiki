@@ -22,6 +22,6 @@
 
 ---
 *Credits*  
-* Images: [NIH Image Bank](https://imagebank.nih.gov/)
-* Icons: [Open Iconic](https://useiconic.com/open/)
 * Fonts: [Google Fonts Roboto](https://www.google.com/fonts/specimen/Roboto)
+* Icons: [Open Iconic](https://useiconic.com/open/)
+* Images: [NIH Image Bank](https://imagebank.nih.gov/)
