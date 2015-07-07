@@ -1,4 +1,4 @@
-**Artifacts further describing our design and development approach:**
+**Artifacts further describing our design and development approach**
 
 * [Rxpectations Video](https://github.com/rxpectations/18f/blob/dev/public/css/base/_base.styl) highlights our journey designing and developing the application
 
@@ -15,7 +15,7 @@
 * [Rxpectations Style Guide]  
 
 ---
-**Visual representations of the design evolution based on user testing and feedback:**
+**Visual representations of the design evolution based on user testing and feedback**
 * [Rxpectations Home Page Design Evolution]
 
 * [Rxpectations Drug Detail Page Design Evolution]
