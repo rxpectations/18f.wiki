@@ -8,11 +8,11 @@
 **Design-specific artifacts**
 * [Rxpectations Final Designs]
 
-* [Rxpectations Design Annotations]
+* [Rxpectations Design Annotations](https://github.com/rxpectations/18f/blob/dev/_artifacts/annotations.pdf)
 
-* [Rxpectations Responsive Showcase Mockup]
+* [Rxpectations Responsive Showcase Mockup](https://github.com/rxpectations/18f/blob/dev/_artifacts/responsive-showcase-mockup.jpg)
 
-* [Rxpectations Style Guide]  
+* [Rxpectations Style Guide](https://github.com/rxpectations/18f/blob/dev/_artifacts/StyleguideV2.pdf)  
 
 ---
 **Visual representations of the design evolution based on user testing and feedback**
