@@ -1,12 +1,11 @@
-**Supplementary information further describing the approach and process used to design and develop the Rxpectations application:**
+**Artifacts further describing our design and development approach:**
 
----
 * [Rxpectations Video](https://github.com/rxpectations/18f/blob/dev/public/css/base/_base.styl) highlights our journey designing and developing the application
 
-* [Rxpectations Approach and Process](https://github.cfpb.gov/CFPB/Design-Development-Team/wiki/April-2015-Monthly-Presentation) details our approach and process designing and developing the application
+* [Rxpectations Approach](https://github.cfpb.gov/CFPB/Design-Development-Team/wiki/April-2015-Monthly-Presentation) details our approach designing and developing the application
 
 ---
-**Design Artifacts**
+**Design-specific artifacts**
 * [Rxpectations Final Designs]
 
 * [Rxpectations Design Annotations]
@@ -16,7 +15,7 @@
 * [Rxpectations Style Guide]  
 
 ---
-**Visual representations of the evolution of our design based on user testing and feedback**
+**Visual representations of the design evolution based on user testing and feedback:**
 * [Rxpectations Home Page Design Evolution]
 
 * [Rxpectations Drug Detail Page Design Evolution]
