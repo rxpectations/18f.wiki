@@ -6,7 +6,7 @@
 
 ---
 **Design-specific artifacts**
-* [Final Designs]
+* [Final Designs](https://github.com/rxpectations/18f/tree/dev/_artifacts/final-designs-jpgs)
 
 * [Design Annotations](https://github.com/rxpectations/18f/blob/dev/_artifacts/annotations.pdf)
 
