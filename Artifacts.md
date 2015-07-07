@@ -1,5 +1,6 @@
 **Supplementary information further describing the approach and process used to design and develop the Rxpectations application:**
 
+---
 * [Rxpectations Video](https://github.com/rxpectations/18f/blob/dev/public/css/base/_base.styl) highlights our journey designing and developing the application
 
 * [Rxpectations Approach and Process](https://github.cfpb.gov/CFPB/Design-Development-Team/wiki/April-2015-Monthly-Presentation) details our approach and process designing and developing the application
