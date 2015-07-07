@@ -8,7 +8,7 @@
 **Design-specific artifacts**
 * [Final Designs](https://github.com/rxpectations/18f/tree/dev/_artifacts/final-designs-jpgs) is a picture inventory of all the pages in Rxpectations
 
-* [Design Annotations](https://github.com/rxpectations/18f/blob/dev/_artifacts/annotations.pdf) describes the functional components of Rxpectations
+* [Design Annotations](https://github.com/rxpectations/18f/blob/dev/_artifacts/annotations.pdf) describes the current and future state functional components of Rxpectations
 
 * [Responsive Showcase Mockup](https://github.com/rxpectations/18f/blob/dev/_artifacts/responsive-showcase-mockup.jpg) demonstrates the Rxpectations' responsive design on multiple devices
 
