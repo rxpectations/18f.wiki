@@ -14,7 +14,6 @@
 
 * [Style Guide](https://github.com/rxpectations/18f/blob/dev/_artifacts/StyleguideV2.pdf)  
 
-**Visual representations of the design evolution based on user testing and feedback**
 * [Home Page Design Evolution](https://github.com/rxpectations/18f/blob/dev/_artifacts/homepage-animated.gif) is an animated GIF showing how the Rxpectations design evolved based on user testing and feedback
 
 * [Drug Detail Page Design Evolution](https://github.com/rxpectations/18f/blob/dev/_artifacts/Drug%20Detail%20Page%20Design%20evolution.gif) is an animated GIF showing how the Rxpectations design evolved based on user testing and feedback
