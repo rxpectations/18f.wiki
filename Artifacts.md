@@ -1,16 +1,16 @@
-**Artifacts further describing our design and development approach**
+**Delivery approach artifacts**
 
-* [Video](https://github.com/rxpectations/18f/blob/dev/_artifacts/Rxpectations%20Build%20Video.mp4) highlights our journey designing and developing the application
+* [Video](https://github.com/rxpectations/18f/blob/dev/_artifacts/Rxpectations%20Build%20Video.mp4) highlights our journey designing and developing Rxpectations
 
-* [Approach Deck](https://github.com/rxpectations/18f/blob/dev/_artifacts/2015-07-07_Rxpectations_Process%20Deck_vf.pdf) details our approach designing and developing the application
+* [Approach Deck](https://github.com/rxpectations/18f/blob/dev/_artifacts/2015-07-07_Rxpectations_Process%20Deck_vf.pdf) details our approach designing and developing Rxpectations
 
 ---
 **Design-specific artifacts**
-* [Final Designs](https://github.com/rxpectations/18f/tree/dev/_artifacts/final-designs-jpgs)
+* [Final Designs](https://github.com/rxpectations/18f/tree/dev/_artifacts/final-designs-jpgs) is a picture inventory of all the pages in Rxpectations
 
-* [Design Annotations](https://github.com/rxpectations/18f/blob/dev/_artifacts/annotations.pdf)
+* [Design Annotations](https://github.com/rxpectations/18f/blob/dev/_artifacts/annotations.pdf) describes the functional components of Rxpectations
 
-* [Responsive Showcase Mockup](https://github.com/rxpectations/18f/blob/dev/_artifacts/responsive-showcase-mockup.jpg)
+* [Responsive Showcase Mockup](https://github.com/rxpectations/18f/blob/dev/_artifacts/responsive-showcase-mockup.jpg) demonstrates the Rxpectations' responsive design on multiple devices
 
 * [Style Guide](https://github.com/rxpectations/18f/blob/dev/_artifacts/StyleguideV2.pdf) is a set of standards describing the colors, typography and other UI elements to consider when developing Rxpectations
 
